@@ -16,7 +16,6 @@ data_2023 = nifty_data[nifty_data.index.year == 2023]
 data_2024 = nifty_data[nifty_data.index.year == 2024]
 data_2025 = nifty_data[nifty_data.index.year == 2025]
 
-
 data_2022.to_csv("linkusd2022.csv", index = False) # Guardamos los CSV
 data_2023.to_csv("linkusd2023.csv", index = False)
 data_2024.to_csv("linkusd2024.csv", index = False)
